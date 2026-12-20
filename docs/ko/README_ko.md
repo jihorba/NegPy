@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="../media/icons/icon.svg" width="96" height="96" alt="NegPy Logo"><h1>NegPy</h1>
+  <img src="../../media/icons/icon.svg" width="96" height="96" alt="NegPy Logo"><h1>NegPy</h1>
 
   [![CI](https://github.com/marcinz606/NegPy/actions/workflows/ci.yml/badge.svg)](https://github.com/marcinz606/NegPy/actions/workflows/ci.yml)
   [![Release](https://img.shields.io/github/v/release/marcinz606/NegPy)](https://github.com/marcinz606/NegPy/releases)
